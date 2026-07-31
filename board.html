@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>게시판 - 아이들 미니게임 놀이터</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="top-nav">
+      <a class="back-link" href="index.html">← 처음으로</a>
+    </div>
+    <h1 class="title">🧩 게시판</h1>
+    <p class="subtitle">게임 이야기를 올리고 함께 봐요</p>
+
+    <div class="card">
+      <h2>✏️ 글쓰기</h2>
+      <form id="post-form">
+        <label for="post-title">제목</label>
+        <input type="text" id="post-title" maxlength="40" placeholder="예) 숨바꼭질 게임" required />
+
+        <label for="post-content">내용</label>
+        <textarea id="post-content" maxlength="300" placeholder="게임 이야기를 적어 주세요" required></textarea>
+
+        <button type="submit" class="btn">올리기 🚀</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>📋 목록</h2>
+      <ul id="post-list" class="post-list"></ul>
+      <p id="empty-state" class="empty-state">아직 올라온 글이 없어요. 첫 글을 올려 보세요!</p>
+    </div>
+  </div>
+
+  <script src="board.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+/* 아이들 미니게임 놀이터 - 공통 스타일 */
+
+@import url('https://cdn.jsdelivr.net/gh/MonadABXY/mona-font/web/mona.css');
+
+:root {
+  --bg: #fff8ee;
+  --card-bg: #ffffff;
+  --accent: #ffb677;
+  --accent-dark: #ff9f4d;
+  --accent-2: #9adfd6;
+  --text-main: #4e3b31;
+  --text-sub: #8a7367;
+  --radius: 24px;
+  --shadow: 0 6px 0 rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text-main);
+  font-family: "Mona12 Text KR", "Mona12", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+.title {
+  font-size: 34px;
+  font-weight: 800;
+  text-align: center;
+  margin: 12px 0 8px;
+}
+
+.emoji-hero {
+  font-size: 64px;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--text-sub);
+  font-size: 20px;
+  margin-bottom: 28px;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 24px;
+}
+
+.steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.steps li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 20px;
+  padding: 10px 0;
+}
+
+.step-num {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--accent-2);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+}
+
+.btn {
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 800;
+  color: #fff;
+  background: var(--accent-dark);
+  border: none;
+  border-radius: var(--radius);
+  padding: 22px;
+  cursor: pointer;
+  box-shadow: 0 6px 0 #d9772b;
+  text-decoration: none;
+  transition: transform 0.05s ease;
+}
+
+.btn:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 #d9772b;
+}
+
+.btn-secondary {
+  background: var(--accent-2);
+  box-shadow: 0 6px 0 #5fb8ab;
+}
+
+.btn-secondary:active {
+  box-shadow: 0 2px 0 #5fb8ab;
+}
+
+.top-nav {
+  text-align: left;
+  margin-bottom: 8px;
+}
+
+.back-link {
+  display: inline-block;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-sub);
+  text-decoration: none;
+  padding: 8px 4px;
+}
+
+label {
+  display: block;
+  font-weight: 700;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  font-size: 20px;
+  font-family: inherit;
+  padding: 14px;
+  border: 3px solid #f0dcc4;
+  border-radius: 16px;
+  margin-bottom: 18px;
+  background: #fffdfa;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--accent-dark);
+}
+
+.post-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.post {
+  background: var(--card-bg);
+  border-radius: 20px;
+  padding: 18px 20px;
+  box-shadow: var(--shadow);
+}
+
+.post-title {
+  font-size: 22px;
+  font-weight: 800;
+  margin: 0 0 8px;
+}
+
+.post-content {
+  font-size: 18px;
+  color: var(--text-main);
+  white-space: pre-wrap;
+  margin: 0 0 10px;
+}
+
+.post-date {
+  font-size: 15px;
+  color: var(--text-sub);
+}
+
+.empty-state {
+  text-align: center;
+  color: var(--text-sub);
+  padding: 30px 0;
+  font-size: 20px;
+}
